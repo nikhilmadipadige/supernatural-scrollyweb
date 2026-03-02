@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supernatural — The Road So Far</title>
+    <meta name="description"
+        content="A reflection on fifteen years of Supernatural. Not a summary. A meditation on faith, family, and the roads we choose.">
+    <link rel="preload" href="assets/images/car.jpg" as="image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor">
+        <div class="cursor__dot"></div>
+        <div class="cursor__ring"></div>
+    </div>
+
+    <!-- Overlays -->
+    <canvas id="grain" aria-hidden="true"></canvas>
+    <div class="motion-blur" id="motion-blur" aria-hidden="true"></div>
+    <div class="hidden-sigil" id="hidden-sigil" aria-hidden="true">
+        <svg viewBox="0 0 200 200" width="120" height="120">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="currentColor" stroke-width="1" />
+            <polygon points="100,15 123,72 185,72 134,108 153,168 100,135 47,168 66,108 15,72 77,72" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linejoin="round" />
+        </svg>
+    </div>
+
+    <!-- Sound Toggle -->
+    <button class="sound-toggle" id="sound-toggle" aria-label="Toggle ambient sound">
+        <span class="sound-toggle__icon">◉</span>
+        <span class="sound-toggle__label">[ SOUND ]</span>
+    </button>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+        <span class="nav__label">[ SPN ]</span>
+        <span class="nav__center">Supernatural</span>
+        <span class="nav__label">[ 2005–2020 ]</span>
+    </nav>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §1 HERO | Large                    -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="hero section" id="hero" data-emotion="mystery">
+        <div class="depth-bg hero__bg" data-depth="0.03">
+            <img src="assets/images/car.jpg" alt="" class="hero__img" fetchpriority="high">
+        </div>
+        <div class="depth-mid hero__overlay"></div>
+
+        <!-- Corner micro-labels -->
+        <span class="corner-label corner-label--tl">EST. 2005</span>
+        <span class="corner-label corner-label--br">327 EPISODES</span>
+
+        <div class="hero__content depth-fg">
+            <div class="hero__title">
+                <div class="hero__line"><span class="hero__word" data-cursor="text">SUPER</span></div>
+                <div class="hero__line hero__line--indent"><span class="hero__word" data-cursor="text">NATURAL</span>
+                </div>
+            </div>
+            <p class="hero__thesis" data-cursor="text">A reflection on faith, family, and the roads we choose.</p>
+            <div class="hero__meta">
+                <span class="hero__tag">[ EST. 2005 ]</span>
+                <span class="hero__tag">[ 15 SEASONS ]</span>
+                <span class="hero__tag">[ 327 EPISODES ]</span>
+            </div>
+        </div>
+
+        <div class="hero__scroll-hint"><span>This way</span><span class="hero__arrow">→</span></div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §2 SUMMARY | Compact               -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="summary section" id="the-summary">
+        <!-- Ghost text background -->
+        <span class="ghost-text ghost-text--left" aria-hidden="true">FAITH</span>
+        <span class="ghost-text ghost-text--right" aria-hidden="true">BLOOD</span>
+
+        <div class="summary__inner">
+            <div class="summary__left">
+                <span class="label">[ THE STORY ]</span>
+                <div class="summary__stats">
+                    <div class="summary__stat"><span class="summary__stat-num">2005–2020</span></div>
+                    <div class="summary__stat"><span class="summary__stat-num">327</span><span
+                            class="summary__stat-unit">Episodes</span></div>
+                    <div class="summary__stat"><span class="summary__stat-num">15</span><span
+                            class="summary__stat-unit">Seasons</span></div>
+                </div>
+            </div>
+            <div class="summary__right">
+                <p class="summary__text">For fifteen seasons, two brothers drove across America chasing ghosts, demons,
+                    and the idea that fate can be rewritten.</p>
+                <p class="summary__text">What began as a hunt became a war — against heaven, hell, and the silence of
+                    God.</p>
+                <p class="summary__text summary__text--accent">This is not a retelling. This is a reflection.</p>
+            </div>
+        </div>
+
+        <span class="section-number" aria-hidden="true">01 / 08</span>
+    </section>
+
+
+    <!-- ──── CHAPTER I ──── -->
+    <div class="chapter" data-chapter>
+        <span class="chapter__number">I</span>
+        <span class="chapter__title">The Road</span>
+    </div>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §3 THE ROAD | Medium               -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="road section" id="the-road" data-emotion="movement">
+        <div class="depth-bg road__ambient" data-depth="0.05"></div>
+        <span class="ghost-text ghost-text--center" aria-hidden="true">HIGHWAY</span>
+
+        <!-- Corner labels -->
+        <span class="corner-label corner-label--tl">SECTION 02</span>
+        <span class="corner-label corner-label--br">EST. 2005</span>
+        <span class="vertical-label vertical-label--left" aria-hidden="true">THE ROAD SO FAR</span>
+
+        <div class="road__grid depth-fg">
+            <div class="road__image-block" data-depth="0.02">
+                <div class="road__image-wrap" data-reveal-img data-cursor="image" data-proximity>
+                    <img src="assets/images/dark-grainy-road.jpg" alt="Headlights cutting through mist" loading="lazy">
+                </div>
+                <span class="image-caption">[ HIGHWAY 36 · 2:47 AM ]</span>
+            </div>
+            <div class="road__text-block">
+                <span class="label">[ THESIS ]</span>
+                <h2 class="road__heading" data-cursor="text">The road isn't escape.</h2>
+                <div class="road__essay">
+                    <p>It's confession.</p>
+                    <p>Every mile adds weight.<br>Every stop leaves something behind.</p>
+                    <p>You don't drive to forget.<br>You drive because the silence between towns<br>is the only honest
+                        conversation you'll ever have.</p>
+                </div>
+
+                <div class="road__spacer"></div>
+
+                <div class="quote-block">
+                    <span class="quote-block__mark">"</span>
+                    <p class="quote-block__text">Saving people. Hunting things.</p>
+                    <p class="quote-block__subtext">The family business.</p>
+                    <span class="quote-block__attr">— Dean Winchester</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__track">
+                <span>SAVING PEOPLE &bull; HUNTING THINGS &bull; THE FAMILY BUSINESS &bull;&nbsp;</span>
+                <span>SAVING PEOPLE &bull; HUNTING THINGS &bull; THE FAMILY BUSINESS &bull;&nbsp;</span>
+                <span>SAVING PEOPLE &bull; HUNTING THINGS &bull; THE FAMILY BUSINESS &bull;&nbsp;</span>
+                <span>SAVING PEOPLE &bull; HUNTING THINGS &bull; THE FAMILY BUSINESS &bull;&nbsp;</span>
+            </div>
+        </div>
+
+        <span class="section-number" aria-hidden="true">02 / 08</span>
+    </section>
+
+
+    <!-- ──── Philosophical Insert ──── -->
+    <div class="insert" data-chapter>
+        <p class="insert__text">"Driver picks the music. Shotgun shuts his cakehole."</p>
+        <span class="insert__rule"></span>
+    </div>
+
+
+    <!-- ──── CHAPTER II ──── -->
+    <div class="chapter" data-chapter>
+        <span class="chapter__number">II</span>
+        <span class="chapter__title">The Archive</span>
+    </div>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §4 THE ARCHIVE | Dense             -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="gallery section" id="the-gallery" data-emotion="identity">
+        <span class="ghost-text ghost-text--right" aria-hidden="true">FREE WILL</span>
+        <span class="corner-label corner-label--tl">ARCHIVE ENTRY — 01</span>
+        <span class="corner-label corner-label--br">CLASSIFIED</span>
+        <span class="vertical-label vertical-label--right" aria-hidden="true">CASE FILES</span>
+
+        <div class="gallery__header">
+            <span class="label">[ CASE FILES ]</span>
+            <h2 class="gallery__title" data-cursor="text">Moments<br>in the dark.</h2>
+            <p class="gallery__subtitle">Every image is evidence. Every frame, a confession.</p>
+        </div>
+
+        <div class="gallery__grid">
+            <div class="gallery__item gallery__item--large" data-magnetic data-cursor="image" data-proximity>
+                <div class="gallery__img-wrap" data-reveal-img><img src="assets/images/67-impala.jpg"
+                        alt="The 1967 Impala" loading="lazy"></div>
+                <div class="gallery__item-info">
+                    <span class="gallery__case-number">CASE 1967-01</span>
+                    <span class="gallery__item-label">[ 67 IMPALA ]</span>
+                    <span class="gallery__item-caption">Not a car. A cathedral on wheels.</span>
+                </div>
+            </div>
+            <div class="gallery__item gallery__item--medium" data-magnetic data-cursor="image" data-proximity>
+                <div class="gallery__img-wrap" data-reveal-img><img src="assets/images/fbi.jpg" alt="FBI badges"
+                        loading="lazy"></div>
+                <div class="gallery__item-info">
+                    <span class="gallery__case-number">CASE 2005-14</span>
+                    <span class="gallery__item-label">[ AGENTS ]</span>
+                    <span class="gallery__item-caption">Fake badges. Real convictions.</span>
+                </div>
+            </div>
+            <div class="gallery__item gallery__item--medium-alt" data-magnetic data-cursor="image" data-proximity>
+                <div class="gallery__img-wrap" data-reveal-img><img src="assets/images/crossroads.jpg" alt="Crossroads"
+                        loading="lazy"></div>
+                <div class="gallery__item-info">
+                    <span class="gallery__case-number">CASE 1983-17</span>
+                    <span class="gallery__item-label">[ CROSSROADS ]</span>
+                    <span class="gallery__item-caption">Contract signed. Debt unpayable.</span>
+                </div>
+            </div>
+            <div class="gallery__item gallery__item--small" data-magnetic data-cursor="image" data-proximity>
+                <div class="gallery__img-wrap" data-reveal-img><img src="assets/images/impala-side-profile.jpg"
+                        alt="Impala trunk" loading="lazy"></div>
+                <div class="gallery__item-info">
+                    <span class="gallery__case-number">INV-0091</span>
+                    <span class="gallery__item-label">[ TRUNK ]</span>
+                    <span class="gallery__item-caption">Everything you need.</span>
+                </div>
+            </div>
+            <div class="gallery__item gallery__item--small-alt" data-magnetic data-cursor="image" data-proximity>
+                <div class="gallery__img-wrap" data-reveal-img><img src="assets/images/aesthetic.jpg" alt="Devil's trap"
+                        loading="lazy"></div>
+                <div class="gallery__item-info">
+                    <span class="gallery__case-number">RIT-0033</span>
+                    <span class="gallery__item-label">[ DEVIL'S TRAP ]</span>
+                    <span class="gallery__item-caption">The geometry of containment.</span>
+                </div>
+            </div>
+        </div>
+
+        <span class="section-number" aria-hidden="true">03 / 08</span>
+    </section>
+
+
+    <!-- ──── Philosophy Tabs ──── -->
+    <section class="philosophy section" id="philosophy">
+        <span class="ghost-text ghost-text--center" aria-hidden="true">BELIEF</span>
+        <div class="philosophy__inner">
+            <span class="label">[ IDEOLOGY ]</span>
+            <h2 class="philosophy__heading" data-cursor="text">What do you believe?</h2>
+
+            <div class="philosophy__tabs">
+                <button class="philosophy__tab active" data-tab="faith" data-cursor="text">Faith</button>
+                <button class="philosophy__tab" data-tab="family" data-cursor="text">Family</button>
+                <button class="philosophy__tab" data-tab="fate" data-cursor="text">Fate</button>
+                <button class="philosophy__tab" data-tab="freewill" data-cursor="text">Free Will</button>
+            </div>
+
+            <div class="philosophy__panels">
+                <div class="philosophy__panel active" data-panel="faith">
+                    <p class="philosophy__line">When the world burns, do you pray —</p>
+                    <p class="philosophy__line philosophy__line--accent">or do you reload?</p>
+                </div>
+                <div class="philosophy__panel" data-panel="family">
+                    <p class="philosophy__line">Blood makes you related.</p>
+                    <p class="philosophy__line philosophy__line--accent">Choice makes you loyal.</p>
+                </div>
+                <div class="philosophy__panel" data-panel="fate">
+                    <p class="philosophy__line">The angels had a plan. Heaven had a script.</p>
+                    <p class="philosophy__line philosophy__line--accent">They tore it up and drove the other way.</p>
+                </div>
+                <div class="philosophy__panel" data-panel="freewill">
+                    <p class="philosophy__line">Every prophecy said they'd fail.</p>
+                    <p class="philosophy__line philosophy__line--accent">Every prophecy was wrong.</p>
+                </div>
+            </div>
+        </div>
+        <span class="section-number" aria-hidden="true">04 / 08</span>
+    </section>
+
+
+    <!-- ──── Philosophical Insert ──── -->
+    <div class="insert" data-chapter>
+        <p class="insert__text">What is grief, if not love persevering?</p>
+        <span class="insert__rule"></span>
+    </div>
+
+
+    <!-- ──── CHAPTER III ──── -->
+    <div class="chapter" data-chapter>
+        <span class="chapter__number">III</span>
+        <span class="chapter__title">The Myth</span>
+    </div>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §5 ATMOSPHERE | Large              -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="atmos section" id="the-atmosphere" data-emotion="myth">
+        <div class="depth-bg atmos__bg" data-depth="0.04">
+            <img src="assets/images/dark-pine-forest.jpg" alt="" class="atmos__bg-img" loading="lazy">
+        </div>
+        <div class="depth-mid atmos__overlay"></div>
+
+        <div class="atmos__big-text depth-fg" aria-hidden="true">
+            <span class="carry-on-text" data-cursor="text">CARRY</span>
+            <span class="carry-on-text" data-cursor="text">ON</span>
+        </div>
+
+        <div class="atmos__quote depth-fg">
+            <blockquote data-cursor="text">After everything —<br>would you still choose this life?</blockquote>
+            <cite>— The question they never answered</cite>
+        </div>
+
+        <span class="corner-label corner-label--tl" style="color: rgba(138,133,128,0.15);">SECTION 05</span>
+        <span class="section-number" aria-hidden="true" style="color: rgba(138,133,128,0.15);">05 / 08</span>
+    </section>
+
+
+    <!-- ──── CHAPTER IV ──── -->
+    <div class="chapter" data-chapter>
+        <span class="chapter__number">IV</span>
+        <span class="chapter__title">The Legacy</span>
+    </div>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §6 LEGACY | Medium                 -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="legacy section" id="the-legacy" data-emotion="legacy">
+        <span class="ghost-text ghost-text--left" aria-hidden="true">LEGACY</span>
+        <span class="corner-label corner-label--tl">SECTION 06</span>
+
+        <div class="legacy__content">
+            <div class="legacy__stats">
+                <div class="legacy__stat" data-cursor="text">
+                    <span class="legacy__number">327</span>
+                    <span class="legacy__unit">episodes</span>
+                </div>
+                <div class="legacy__stat" data-cursor="text">
+                    <span class="legacy__number">15</span>
+                    <span class="legacy__unit">seasons</span>
+                </div>
+                <div class="legacy__stat" data-cursor="text">
+                    <span class="legacy__number">∞</span>
+                    <span class="legacy__unit">losses</span>
+                </div>
+            </div>
+            <p class="legacy__thesis" data-cursor="text">One story about love<br>disguised as war.</p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline" id="timeline">
+            <div class="timeline__line">
+                <div class="timeline__dot" data-year="2005" style="left: 0%"><span
+                        class="timeline__label">2005</span><span class="timeline__micro">Pilot. Two brothers. One
+                        mission.</span></div>
+                <div class="timeline__dot" style="left: 13%"><span class="timeline__label">S3</span><span
+                        class="timeline__micro">The deal comes due.</span></div>
+                <div class="timeline__dot" style="left: 27%"><span class="timeline__label">S5</span><span
+                        class="timeline__micro">The Apocalypse. Free will wins.</span></div>
+                <div class="timeline__dot" style="left: 40%"><span class="timeline__label">S7</span><span
+                        class="timeline__micro">Rock bottom. No allies.</span></div>
+                <div class="timeline__dot" style="left: 53%"><span class="timeline__label">S9</span><span
+                        class="timeline__micro">Heaven falls. Trust breaks.</span></div>
+                <div class="timeline__dot" style="left: 67%"><span class="timeline__label">S11</span><span
+                        class="timeline__micro">God was here. All along.</span></div>
+                <div class="timeline__dot" style="left: 87%"><span class="timeline__label">S14</span><span
+                        class="timeline__micro">The story fights the writer.</span></div>
+                <div class="timeline__dot" style="left: 100%"><span class="timeline__label">2020</span><span
+                        class="timeline__micro">Carry on.</span></div>
+            </div>
+        </div>
+
+        <span class="section-number" aria-hidden="true">06 / 08</span>
+    </section>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §7 EMOTIONAL | Compact             -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="emotional section" id="the-emotional" data-emotion="legacy">
+        <div class="emotional__content">
+            <p class="emotional__question" data-cursor="text" id="emotional-question">After everything—<br>would you
+                still carry on?</p>
+        </div>
+        <span class="section-number" aria-hidden="true">07 / 08</span>
+    </section>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §8 CLOSING LETTER | Compact        -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="letter section" id="the-letter" data-emotion="legacy">
+        <div class="letter__content">
+            <span class="label">[ TO THE ONES WHO STAYED ]</span>
+            <div class="letter__body" data-cursor="text">
+                <p>To the ones who kept driving.</p>
+                <p>To the ones who stayed when heaven fell<br>and hell opened its doors.</p>
+                <p>To the ones who chose family<br>over fate, over prophecy, over God himself.</p>
+                <p class="letter__final">To the ones who carried on.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════ -->
+    <!-- §9 OUTRO | Compact                 -->
+    <!-- ═══════════════════════════════════ -->
+    <section class="outro section" id="the-outro" data-emotion="legacy">
+        <div class="outro__content">
+            <svg class="outro__symbol" data-cursor="symbol" viewBox="0 0 200 200" width="60" height="60">
+                <circle cx="100" cy="100" r="90" fill="none" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="100" cy="100" r="70" fill="none" stroke="currentColor" stroke-width="1" />
+                <polygon points="100,15 123,72 185,72 134,108 153,168 100,135 47,168 66,108 15,72 77,72" fill="none"
+                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+            <p class="outro__tag">[ 2005 — FOREVER ]</p>
+            <p class="outro__credit">A visual tribute.</p>
+            <p class="outro__signature">Built with reverence, not nostalgia.</p>
+        </div>
+        <span class="section-number" aria-hidden="true">08 / 08</span>
+    </section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
